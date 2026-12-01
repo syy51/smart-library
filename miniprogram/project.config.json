@@ -1,0 +1,10 @@
+{
+  "appid": "touristappid",
+  "projectname": "smart-library-v4",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "./",
+  "setting": {
+    "urlCheck": false,
+    "es6": true
+  }
+}

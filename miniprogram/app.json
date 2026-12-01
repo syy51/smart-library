@@ -1,0 +1,28 @@
+{
+  "pages": [
+    "pages/catalog/index",
+    "pages/detail/index",
+    "pages/account/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "智慧图书馆",
+    "navigationBarBackgroundColor": "#173f42",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f4f5ef"
+  },
+  "tabBar": {
+    "color": "#637b79",
+    "selectedColor": "#256d60",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/catalog/index",
+        "text": "发现好书"
+      },
+      {
+        "pagePath": "pages/account/index",
+        "text": "我的借阅"
+      }
+    ]
+  }
+}

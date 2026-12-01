@@ -1,0 +1,5 @@
+const {call,error}=require('../../utils/api');
+Page({data:{q:'',cats:['全部分类'],ci:0,books:[],rec:[],stats:[0,0,0],page:1,pages:1,busy:false},
+onShow(){this.load(1)},input(e){this.setData({q:e.detail.value})},category(e){this.setData({ci:Number(e.detail.value)});this.load(1)},search(){this.load(1)},reset(){this.setData({q:'',ci:0});this.load(1)},
+async load(p){if(this.data.busy)return;this.setData({busy:true});try{const d=await call('/books',{q:this.data.q,category:this.data.ci?this.data.cats[this.data.ci]:'',page:p});this.setData({books:d.books,rec:d.recommended,stats:d.stats,cats:['全部分类',...d.categories],page:d.page,pages:d.pages});}catch(e){error(e)}finally{this.setData({busy:false})}},
+prev(){if(this.data.page>1)this.load(this.data.page-1)},next(){if(this.data.page<this.data.pages)this.load(this.data.page+1)},detail(e){wx.navigateTo({url:'/pages/detail/index?id='+e.currentTarget.dataset.id})}})
