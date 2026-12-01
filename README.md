@@ -1,8 +1,17 @@
 # Smart Library · 智慧图书馆
-
+![Version](https://img.shields.io/badge/version-4.0.1-blue)
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Flask](https://img.shields.io/badge/Flask-3.x-green)
+![Database](https://img.shields.io/badge/Database-SQLite-003B57)
+![Platform](https://img.shields.io/badge/Platform-WeChat-07C160)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+[![Backend tests](https://github.com/syy51/smart-library/actions/workflows/test.yml/badge.svg)](https://github.com/syy51/smart-library/actions/workflows/test.yml)
 Flask + SQLite + 微信小程序的多端图书借阅管理系统。最初用于数据库应用开发课程实验。
 
-> 当前为 V4.0.1 开源准备版。原 V4.0 已在服务器与微信开发工具中运行；本整理版需重新测试。正式微信发布尚未验证。
+> 当前版本：V4.0.1。
+> 原 V4.0 已完成公网部署、微信小程序真机测试及跨端数据同步。
+> V4.0.1 已通过 GitHub Actions 后端集成测试。
+> 微信小程序暂为开发测试版，尚未正式发布。。
 
 ## 功能 Features
 
@@ -11,7 +20,7 @@ Flask + SQLite + 微信小程序的多端图书借阅管理系统。最初用于
 - 网页管理员审批、库存事务、多管理员管理与操作日志
 - Excel 导入导出、运营数据统计、数据库备份
 - 原生微信小程序读者端，通过 JSON API 与网页共享数据库
-
+``
 ## 项目结构
 
 ```text
@@ -62,6 +71,10 @@ borrowing requests, administrator approvals, stock management, Excel import/expo
 To run locally, install requirements, set an administrator password, and run `python app.py`.
 Configure your own HTTPS endpoint for the mini program. No production data is distributed.
 
-## License
+## License · 开源许可证
 
-尚未确定开源许可证。在仓库所有者确认授权并添加 LICENSE 前，不授予额外的复制、修改或分发许可。
+本项目采用 MIT License 开源许可证。
+
+Copyright (c) 2026 syy51
+
+详情请参阅 [LICENSE](LICENSE) 文件。
